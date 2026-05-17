@@ -40,9 +40,7 @@ export class Agenda {
           costo: servicio.costo,
           admin: admin,
         });
-        logger.debug(
-          'ESTADO DEL TURNO PUTO COMO NICO PAZ, GALLO CLAUDIO: ' + turno.estado.constructor,
-        );
+
         turno.fechaHora = Agenda.configurarFechaCercana(
           disponibilidad.diaSemana,
           calcularHoraDesdeMinutos(actualMinutos),
