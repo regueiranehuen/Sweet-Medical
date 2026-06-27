@@ -1,8 +1,8 @@
 export default function Contacto() {
   return (
     <div className="contacto-page">
-      <h1>Contacta a Nihui que solucionara todos tus problemas:</h1>
-      <p>Email: nehuennegreira@gmail.com</p>
+      <h1 className="text-ellipsis">Contacta a Nihui que solucionara todos tus problemas:</h1>
+      <p className="text-ellipsis">Email: nehuennegreira@gmail.com</p>
     </div>
   );
 }
