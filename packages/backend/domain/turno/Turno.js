@@ -71,6 +71,11 @@ export class Turno {
       proponenteId: usuario.id || usuario._id,
     };
 
+
+    console.log("usuario DE MIERDA: ", usuario);
+    console.log("nuevaFechaHora DE MIERDA: ",nuevaFechaHora);
+    console.log("motivo DE MIERDA: ", motivo);
+
     const notificacion = this.actualizarEstado(
       usuario,
       new PendienteReprogramacion(this),
