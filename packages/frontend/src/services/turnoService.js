@@ -141,8 +141,5 @@ export const getHistorialPacienteMe = async ({ email, password }) => {
   const res = await axios.get(`${getApiBaseUrl()}/pacientes/me/turnos`, {
     headers: authHeaders(email, password),
   });
-  console.log('RES DE MIERDA: ' + res);
-  console.log('RES.DATA DE MIERDA: ' + res.data);
-  console.log('RES.DATA.TURNOS DE MIERDA: ' + res.data.data.turnos);
   return res.data.data;
 };
